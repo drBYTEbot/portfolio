@@ -87,6 +87,7 @@
     // ensure dino wired
     const dino = tradContent.querySelector('#dinoGame');
     if (dino) initDino(dino);
+    setupChatAnim(tradContent);
   }
 
   // ---- Panel ----
@@ -96,7 +97,7 @@
     stopAllDino();
     stopTts();
     const reg = data.regions[s.region];
-    panelRegion.textContent = reg.theme;
+    panelRegion.textContent = s.regionLabel || reg.theme;
     panelTitle.textContent = s.title;
     panelBody.innerHTML = s.body;
     panel.style.display = 'grid';
@@ -105,6 +106,7 @@
       const dino = panelBody.querySelector('#dinoGame');
       if (dino) initDino(dino);
     }
+    setupChatAnim(panelBody);
   }
   window.__APP__ = { open };
 
@@ -179,6 +181,65 @@
       if (target) target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
     }
   });
+
+  // Writing notebook: switch sheets via the scrollable top tabs
+  document.addEventListener('click', (e) => {
+    const tab = e.target.closest('.w-tab');
+    if (!tab) return;
+    const group = tab.closest('.writing');
+    if (!group) return;
+    const sheetId = tab.dataset.sheet;
+    group.querySelectorAll('.w-tab').forEach((t) => {
+      const on = t === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', String(on));
+    });
+    let activeSheet = null;
+    group.querySelectorAll('.w-sheet').forEach((sh) => {
+      const on = sh.id === sheetId;
+      sh.classList.toggle('active', on);
+      if (on) activeSheet = sh;
+    });
+    if (activeSheet) replayChat(activeSheet);
+    if (tab.closest('#panelBody')) {
+      const card = panel.querySelector('.panel-card');
+      if (card) card.scrollTop = 0;
+    }
+  });
+
+  // ---- Chat transcripts: reveal bubbles as they scroll into view ----
+  function setupChatAnim(scope) {
+    if (!scope || reduced || !window.IntersectionObserver) return;
+    scope.querySelectorAll('.chat').forEach((chat) => {
+      if (chat.dataset.anim) return;
+      chat.dataset.anim = '1';
+      chat.classList.add('anim');
+      const items = chat.querySelectorAll('.chat-msg, .chat-time, .chat-note, .chat-intro');
+      const io = new IntersectionObserver((entries) => {
+        let i = 0;
+        entries.forEach((en) => {
+          if (!en.isIntersecting) return;
+          const el = en.target;
+          el.style.transitionDelay = Math.min(i, 6) * 45 + 'ms';
+          el.classList.add('in');
+          io.unobserve(el);
+          i++;
+        });
+      }, { root: null, rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      chat._io = io;
+      items.forEach((el) => io.observe(el));
+    });
+  }
+
+  function replayChat(sheet) {
+    if (!sheet || reduced) return;
+    sheet.querySelectorAll('.chat').forEach((chat) => {
+      const items = chat.querySelectorAll('.chat-msg, .chat-time, .chat-note, .chat-intro');
+      items.forEach((el) => { el.classList.remove('in'); el.style.transitionDelay = ''; });
+      void chat.offsetWidth;
+      if (chat._io) items.forEach((el) => chat._io.observe(el));
+    });
+  }
 
   function closePanel() {
     if (panel.classList.contains('closing')) return;

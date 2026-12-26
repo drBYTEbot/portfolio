@@ -53,8 +53,9 @@
     const n = list.length;
     const spread = (idx - (n - 1) / 2) * 0.55;
     const rad = 26 + (idx % 2) * 18;
-    const x = reg.anchor.x + Math.sin(spread) * rad + (idx % 2 ? 16 : -16);
-    const y = reg.anchor.y + Math.cos(spread) * rad * 0.5 + (idx % 2 ? 12 : -6);
+    let x = reg.anchor.x + Math.sin(spread) * rad + (idx % 2 ? 16 : -16);
+    let y = reg.anchor.y + Math.cos(spread) * rad * 0.5 + (idx % 2 ? 12 : -6);
+    if (s.pos) { x = s.pos.x; y = s.pos.y; }
     s._pos = { x, y };
 
     const path = el('path', {
@@ -69,7 +70,7 @@
     g.appendChild(el('circle', { class: 'node', cx: x, cy: y, r: 7 }));
     const t = el('text', { class: 'n-label', x: x, y: y - 15 }); t.textContent = s.title;
     const sub = el('text', { class: 'n-sub', x: x, y: y + 19 });
-    sub.textContent = reg.theme.split('·')[0].trim().split(' ')[0];
+    sub.textContent = s.sub || reg.theme.split('·')[0].trim().split(' ')[0];
     g.appendChild(t); g.appendChild(sub);
     neuronG.appendChild(g);
     s._el = g; s._lobe = regionEls[s.region];

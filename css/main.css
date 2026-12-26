@@ -356,3 +356,85 @@ kbd {
 .panel-card .tl-loc { color: #b0453a; line-height: 28px; margin: 0; }
 .panel-card .tl ul li { line-height: 28px; padding: 0 0 0 18px; color: #3a3f4a; border-bottom: none; }
 .panel-card .tl ul li::before { color: #b0453a; }
+
+/* ===== Writing notebook: scrollable tabs + sheets ===== */
+.w-tabs {
+  display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px;
+  scrollbar-width: thin; scrollbar-color: var(--gold-dim) transparent;
+}
+.w-tabs::-webkit-scrollbar { height: 8px; }
+.w-tabs::-webkit-scrollbar-track { background: transparent; }
+.w-tabs::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 4px; }
+.w-tab {
+  flex: 0 0 auto; white-space: nowrap; cursor: pointer;
+  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.04em;
+  color: var(--gold-light); background: rgba(212,175,55,0.08);
+  border: 1px solid var(--line); border-radius: 10px 10px 0 0;
+  padding: 8px 14px; transition: background .2s, color .2s;
+}
+.w-tab:hover { background: rgba(212,175,55,0.18); }
+.w-tab.active { color: #0b0d12; background: var(--gold); border-color: var(--gold); }
+.w-sheet { display: none; border: 1px solid var(--line); border-radius: 0 12px 12px 12px; padding: 16px; }
+.w-sheet.active { display: block; }
+.w-sheet .w-title { font-family: var(--font-serif); font-weight: 400; font-size: 1.2rem; color: var(--gold-light); margin: 0 0 6px; }
+.w-sheet .w-sheet-date { font-family: var(--font-mono); font-size: 0.76rem; color: var(--gold); margin: 0 0 8px; }
+.w-sheet p { color: var(--text-dim); font-size: 0.92rem; margin: 0 0 10px; }
+.w-empty { color: var(--text-dim); font-size: 0.9rem; }
+/* paper/panel overrides */
+.panel-card .w-tabs { padding-bottom: 8px; margin-bottom: 14px; scrollbar-color: rgba(120,95,30,0.45) transparent; }
+.panel-card .w-tabs::-webkit-scrollbar-track { background: rgba(0,0,0,0.06); border-radius: 4px; }
+.panel-card .w-tabs::-webkit-scrollbar-thumb { background: rgba(120,95,30,0.45); }
+.panel-card .w-tab { color: #6b5a2a; background: #fffefb; border: 1px solid rgba(120,95,30,0.45); }
+.panel-card .w-tab:hover { background: #fdfaf2; }
+.panel-card .w-tab.active { color: #fff; background: #b0453a; border-color: #b0453a; }
+.panel-card .w-sheet { background: #fffefb; border: 1px solid rgba(120,95,30,0.45); border-radius: 0 12px 12px 12px; padding: 16px 18px; }
+.panel-card .w-sheet .w-title { color: #1b1d26; text-decoration: underline; text-underline-offset: 3px; line-height: 28px; margin: 0; }
+.panel-card .w-sheet .w-sheet-date { color: #b0453a; line-height: 28px; }
+.panel-card .w-sheet p { color: #3a3f4a; line-height: 28px; }
+.panel-card .w-empty { color: #6b7280; }
+
+/* Writing — small Reflections section under a piece */
+.w-reflection { margin-top: 18px; border-top: 1px dashed var(--line); padding-top: 10px; }
+.w-reflection .w-refl-title { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 6px; }
+.w-reflection p { font-size: 0.82rem; color: var(--text-dim); }
+.panel-card .w-reflection { border-top: 1px dashed rgba(120,95,30,0.45); margin-top: 18px; padding-top: 10px; }
+.panel-card .w-reflection .w-refl-title { color: #b0453a; line-height: 28px; margin: 0; }
+.panel-card .w-reflection p { font-size: 0.82rem; color: #6b7280; line-height: 28px; }
+
+/* ===== Writing: chat-style story (User right, AI left) ===== */
+.chat { display: flex; flex-direction: column; gap: 10px; }
+.chat-intro { color: var(--text-dim); font-style: italic; font-size: 0.9rem; line-height: 1.55; margin: 0 0 10px; }
+.chat-note { font-style: italic; font-size: 0.86rem; line-height: 1.5; color: var(--text-dim); border-left: 2px solid var(--line); padding-left: 10px; }
+.chat-note b { font-style: normal; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; color: var(--gold); }
+.chat-time { align-self: center; text-align: center; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); margin: 12px 0 2px; }
+.chat-msg { max-width: 80%; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.03); }
+.chat-msg .chat-who { display: block; font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+.chat-msg p { margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--text); }
+.chat-msg.ai { align-self: flex-start; border-bottom-left-radius: 4px; }
+.chat-msg.user { align-self: flex-end; background: rgba(212,175,55,0.12); border-bottom-right-radius: 4px; }
+/* paper/panel overrides */
+.panel-card .w-sheet .chat-intro { color: #6b7280; line-height: 1.55; margin: 0 0 16px; }
+.panel-card .chat-note { color: #6b7280; border-left-color: rgba(120,95,30,0.45); line-height: 1.5; }
+.panel-card .chat-note b { color: #b0453a; }
+.panel-card .chat-time { color: #b0453a; }
+.panel-card .chat-msg { background: #f4efe6; border: 1px solid rgba(120,95,30,0.4); }
+.panel-card .chat-who { color: #b0453a; }
+.panel-card .w-sheet .chat-msg p { color: #23252e; line-height: 1.5; margin: 0; }
+.panel-card .chat-msg.user { background: #fbe9e4; border-color: rgba(176,69,58,0.4); }
+/* reveal-on-scroll: AI slides in from the left, User from the right (JS adds .anim) */
+.chat.anim .chat-msg,
+.chat.anim .chat-time,
+.chat.anim .chat-note,
+.chat.anim .chat-intro { opacity: 0; transition: opacity .45s ease, transform .45s ease; will-change: opacity, transform; }
+.chat.anim .chat-msg.ai { transform: translateX(-16px); }
+.chat.anim .chat-msg.user { transform: translateX(16px); }
+.chat.anim .chat-time,
+.chat.anim .chat-note,
+.chat.anim .chat-intro { transform: translateY(8px); }
+.chat.anim .chat-msg.in,
+.chat.anim .chat-time.in,
+.chat.anim .chat-note.in,
+.chat.anim .chat-intro.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .chat.anim .chat-msg, .chat.anim .chat-time, .chat.anim .chat-note, .chat.anim .chat-intro { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
