@@ -438,3 +438,6 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   .chat.anim .chat-msg, .chat.anim .chat-time, .chat.anim .chat-note, .chat.anim .chat-intro { opacity: 1 !important; transform: none !important; transition: none !important; }
 }
+
+/* "Who should I be for Halloween?" — smaller type so every poem line fits on one line */
+#w-who-should-i-be-for-halloween p { font-size: 0.78rem; letter-spacing: -0.01em; }
