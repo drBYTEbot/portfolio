@@ -6,15 +6,31 @@
   const root = document.getElementById('tradContent');
   if (!data || !root) return;
 
+  let sectionCount = 0;
   function renderSection(s) {
     const reg = data.regions[s.region] || {};
+    const num = String(++sectionCount).padStart(2, '0');
     return '<section class="pv-section" id="sec-' + s.id + '" aria-labelledby="h-' + s.id + '">' +
-      '<div class="panel-region">' + (s.regionLabel || reg.theme || '') + '</div>' +
+      '<div class="pv-sec-kicker"><span class="pv-num">' + num + '</span><span class="panel-region">' + (s.regionLabel || reg.theme || '') + '</span></div>' +
       '<h2 id="h-' + s.id + '">' + s.title + '</h2>' +
       '<div class="panel-body">' + s.body + '</div>' +
       '</section>';
   }
   root.innerHTML = data.sections.map(renderSection).join('');
+
+  // Reveal sections as they scroll into view
+  const reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (!reducedMotion && 'IntersectionObserver' in window) {
+    document.body.classList.add('pv-anim');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+      });
+    }, { root: null, rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+    root.querySelectorAll('.pv-section').forEach((sec) => io.observe(sec));
+  }
 
   // Tabs — Writing notebook + Education (nested) tabs
   document.addEventListener('click', (e) => {
