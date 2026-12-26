@@ -1,27 +1,107 @@
-/* ===== responsive.css ===== */
+/* ===== responsive.css — sizing & layout for every screen ===== */
+
+/* Base safeguards */
+html { -webkit-text-size-adjust: 100%; }
+img, svg, canvas, video { max-width: 100%; }
+/* viewport height that adapts to mobile browser chrome */
+#app { min-height: 100vh; min-height: 100dvh; }
+.panel-card { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+
+/* Extra-large screens: keep the brain generous but contained */
+@media (min-width: 1200px) {
+  .brain-stage { padding: 34px; }
+  #brainSvg { width: min(84vw, 820px); }
+}
+
+/* Tablets / small laptops */
+@media (max-width: 900px) {
+  #brainSvg { width: min(92vw, 640px); }
+}
+
+/* Phones / tablets portrait */
 @media (max-width: 768px) {
+  .hud { padding: 10px 12px; gap: 8px; }
   .hud-progress { display: none; }
-  .hud { padding: 10px 12px; }
-  .hud-btn { font-size: 0.72rem; padding: 7px 11px; }
+  .hud-btn { font-size: 0.72rem; padding: 8px 12px; }
 
-  #brainSvg { width: 96vw; max-height: 64vh; }
+  #brainSvg { width: 96vw; max-height: 62vh; }
+  .brain-stage { padding: 10px 12px 42px; }
+  .brain-hint { font-size: 0.64rem; padding: 0 10px; bottom: 10px; }
 
-  .panel-card { padding: 22px 18px 22px 72px; }
-  .panel-card h2 { font-size: 1.6rem; }
+  .landing-inner { padding: 18px; }
+  .landing-title { font-size: clamp(2.5rem, 16vw, 4.5rem); }
+  .landing-tag { font-size: 0.9rem; padding: 0 6px; }
+  .explore-btn { padding: 14px 38px; font-size: 0.9rem; letter-spacing: 0.24em; }
 
-  .course-grid { grid-template-columns: 1fr; }
-  .proj-grid, .lead-grid, .res-grid { grid-template-columns: 1fr; }
-
-  .landing-title { font-size: clamp(2.6rem, 16vw, 4.5rem); }
-  .brain-hint { font-size: 0.64rem; padding: 0 10px; }
+  #panel { padding: 10px; }
+  .panel-card { width: 100%; max-height: 90vh; padding: 22px 18px 22px 64px; border-radius: 14px; }
+  .panel-card h2 { font-size: 1.55rem; line-height: 44px; margin-bottom: 20px; }
+  .panel-card .panel-body { font-size: 0.92rem; }
+  .panel-card .w-sheet { padding: 14px 14px; }
+  .panel-card .w-tab { font-size: 0.74rem; padding: 7px 12px; }
+  .panel-card .w-tabs { padding-bottom: 8px; margin-bottom: 12px; }
+  .panel-card .chat-msg { max-width: 88%; padding: 7px 11px; }
+  .panel-card .chat-msg p { font-size: 0.86rem; }
+  .panel-card .tl { padding: 10px 12px; }
+  .panel-card .tl h4 { font-size: 0.98rem; }
+  .panel-card .tl p, .panel-card .tl ul li { font-size: 0.84rem; }
+  .panel-card .proj, .panel-card .lead, .panel-card .award, .panel-card .ld { padding: 11px 12px; }
+  .panel-card .ld ul li { font-size: 0.84rem; }
+  .panel-card .award p { font-size: 0.84rem; }
+  .panel-card .about-intro { padding: 12px; }
+  .panel-card .kv li { padding: 2px 12px; }
+  .panel-card .contact-links { flex-direction: column; }
+  .panel-card .contact-links .cl { width: 100%; }
+  .panel-card .skill-cluster { padding-left: 8px; }
+  .panel-card .skill-cluster span { font-size: 0.78rem; padding: 4px 10px; }
+  .panel-card .tag { font-size: 0.66rem; }
+  .award-grid, .course-grid, .proj-grid, .lead-grid { grid-template-columns: 1fr; }
 }
 
-@media (max-width: 420px) {
-  .hud-btn#pageBtn { display: none; }
-  .landing-tag { font-size: 0.85rem; }
+/* Small phones */
+@media (max-width: 480px) {
+  .hud { padding: 8px 10px; gap: 6px; }
+  .hud-btn { font-size: 0.68rem; padding: 7px 10px; }
+  #panel { padding: 6px; }
+  .panel-card { max-height: 94vh; padding: 18px 12px 18px 52px; }
+  .panel-card h2 { font-size: 1.35rem; line-height: 38px; margin-bottom: 16px; }
+  .panel-card .panel-body { font-size: 0.88rem; }
+  .panel-card .w-tab { font-size: 0.68rem; padding: 6px 10px; }
+  .panel-card .w-sheet { padding: 10px 10px; }
+  .panel-card .chat-msg { max-width: 93%; padding: 6px 9px; }
+  .panel-card .chat-msg p { font-size: 0.82rem; }
+  .panel-card .tl { padding: 9px 10px; }
+  .panel-card .tl h4 { font-size: 0.92rem; }
+  .panel-card .tl p, .panel-card .tl ul li { font-size: 0.8rem; }
+  .panel-card .tl-loc { font-size: 0.72rem; }
+  .panel-card .timeline .exp-cat { font-size: 0.72rem; }
+  .panel-card .proj, .panel-card .lead, .panel-card .award, .panel-card .ld { padding: 10px 10px; }
+  .panel-card .skill-cluster span { font-size: 0.74rem; }
+  .panel-card .ld-sub { font-size: 0.7rem; }
+  .panel-card .skill-cluster h4 { font-size: 0.7rem; }
+  .landing-title { font-size: clamp(2.3rem, 15vw, 3.6rem); }
+  .explore-btn { padding: 13px 30px; font-size: 0.85rem; }
+  .brain-hint { font-size: 0.6rem; }
 }
 
-/* Larger screens: give the brain room */
-@media (min-width: 1100px) {
-  .brain-stage { padding: 30px; }
+/* Very narrow phones */
+@media (max-width: 360px) {
+  .hud-btn { font-size: 0.64rem; padding: 6px 8px; }
+  .panel-card { padding: 16px 10px 16px 46px; }
+  .panel-card h2 { font-size: 1.2rem; }
+}
+
+/* Short landscape screens (phones on their side) */
+@media (max-height: 560px) and (orientation: landscape) {
+  .brain-stage { padding: 6px 12px 28px; }
+  #brainSvg { max-height: 68vh; width: auto; max-width: 86vw; }
+  .brain-hint { display: none; }
+  .landing-tag { margin: 12px auto 16px; }
+  .explore-btn { padding: 10px 30px; }
+  .landing-inner { max-height: 100vh; overflow-y: auto; }
+}
+
+/* Touch devices: don't rely on hover lift */
+@media (hover: none) {
+  .explore-btn:hover { transform: none; }
 }
