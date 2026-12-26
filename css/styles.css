@@ -173,13 +173,12 @@ kbd {
 .panel-card .link-btn { color: #6b5a2a; background: rgba(0,0,0,0.05); border-color: rgba(0,0,0,0.15); }
 .panel-card .link-btn:hover { color: #b0453a; }
 /* card outlines + ink text on paper */
-.panel-card .proj, .panel-card .lead, .panel-card .res,
+.panel-card .proj, .panel-card .lead,
 .panel-card .skill-cluster span, .panel-card .tag, .panel-card .contact-links .cl { border-color: rgba(120,95,30,0.45); }
-.panel-card .proj h4, .panel-card .lead h4, .panel-card .res h4 { color: #1b1d26; }
-.panel-card .proj p, .panel-card .lead p, .panel-card .res p { color: #3a3f4a; }
+.panel-card .proj h4, .panel-card .lead h4 { color: #1b1d26; }
+.panel-card .proj p, .panel-card .lead p { color: #3a3f4a; }
 /* Projects page: white-filled, smaller cards, clear of red margin */
 .panel-card .proj { background: #fffefb; padding: 12px 14px; }
-.panel-card .res { background: #fffefb; }
 .panel-card .lead { background: #fffefb; }
 /* about intro box + kv bubbles (white fill) */
 .panel-card .about-intro { background: #fffefb; border: 1px solid rgba(120,95,30,0.45); border-radius: 12px; padding: 16px; }
@@ -210,7 +209,7 @@ kbd {
 .panel-card .panel-body p { margin: 0 0 28px; }
 .panel-card h2 { line-height: 56px; margin: 0 0 28px; }
 .panel-card .panel-body h4 { line-height: 28px; margin: 28px 0 0; }
-.panel-card .kv li { line-height: 28px; padding: 0; }
+.panel-card .kv li { line-height: 28px; padding: 2px 16px; }
 .panel-card .course-grid ul { padding-left: 0; margin: 0; }
 .panel-card .course-grid li { display: inline-block; background: #fffefb; border: 1px solid rgba(120,95,30,0.45); border-radius: 18px; padding: 6px 14px; margin: 4px 6px 4px 0; line-height: 1.5; }
 .panel-card .course-grid i { margin-left: 8px; }
@@ -221,10 +220,10 @@ kbd {
 /* underlines for dates + titles, bullets for summaries */
 .panel-card .tl-d { text-decoration: underline; text-underline-offset: 3px; }
 .panel-card .tl h4 { text-decoration: underline; text-underline-offset: 3px; }
-.panel-card .proj h4, .panel-card .lead h4, .panel-card .res h4,
+.panel-card .proj h4, .panel-card .lead h4,
 .panel-card .course-grid h4, .panel-card .skill-cluster h4 { text-decoration: underline; text-underline-offset: 3px; }
-.panel-card .tl p, .panel-card .proj p, .panel-card .lead p, .panel-card .res p { position: relative; padding-left: 18px; }
-.panel-card .tl p::before, .panel-card .proj p::before, .panel-card .lead p::before, .panel-card .res p::before { content: "\2022"; position: absolute; left: 0; color: #b0453a; }
+.panel-card .tl p, .panel-card .proj p, .panel-card .lead p { position: relative; padding-left: 18px; }
+.panel-card .tl p::before, .panel-card .proj p::before, .panel-card .lead p::before { content: "\2022"; position: absolute; left: 0; color: #b0453a; }
 @keyframes panelIn { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
 /* closing-book animation when a node panel is dismissed */
 @keyframes bookClose {
@@ -279,10 +278,10 @@ kbd {
 .course-grid li { display: flex; justify-content: space-between; gap: 10px; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.88rem; }
 .course-grid i { color: var(--text-dim); font-style: normal; font-family: var(--font-mono); font-size: 0.76rem; }
 
-.proj-grid, .lead-grid, .res-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
-.proj, .lead, .res { background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
-.proj h4, .lead h4, .res h4 { font-family: var(--font-serif); font-size: 1.2rem; margin-bottom: 6px; color: var(--gold-light); }
-.proj p, .lead p, .res p { font-size: 0.86rem; color: var(--text-dim); line-height: 1.45; }
+.proj-grid, .lead-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.proj, .lead { background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.proj h4, .lead h4 { font-family: var(--font-serif); font-size: 1.2rem; margin-bottom: 6px; color: var(--gold-light); }
+.proj p, .lead p { font-size: 0.86rem; color: var(--text-dim); line-height: 1.45; }
 .tag { display: inline-block; font-family: var(--font-mono); font-size: 0.7rem; background: transparent; color: var(--gold-light); border: 1px solid var(--line); border-radius: 5px; padding: 2px 7px; margin: 8px 4px 0 0; }
 .plinks { margin-top: 10px; }
 .plinks a { font-family: var(--font-mono); font-size: 0.78rem; border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px; }
@@ -338,14 +337,6 @@ kbd {
 .panel-card .ld-sub { color: #b0453a; line-height: 28px; margin: 0 0 6px; }
 .panel-card .ld ul li { line-height: 28px; padding: 0 0 0 18px; color: #3a3f4a; }
 .panel-card .ld ul li::before { color: #b0453a; }
-
-/* Next-page navigation button between sections */
-.next-btn {
-  display: block; font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em;
-  color: #0b0d12; background: var(--gold); border: none; border-radius: 30px;
-  padding: 10px 22px; cursor: pointer; margin: 24px auto 0; transition: transform .2s, box-shadow .2s;
-}
-.next-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(212,175,55,0.4); }
 
 /* timeline detail bullets (experience) */
 .tl-loc { font-family: var(--font-mono); font-size: 0.76rem; color: var(--gold); margin: 0 0 4px; }

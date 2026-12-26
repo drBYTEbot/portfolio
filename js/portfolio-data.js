@@ -32,7 +32,7 @@ window.PORTFOLIO = {
         <button type="button" class="tts-btn" data-tts>&#9836; Read aloud</button>
         <a class="link-btn" href="https://www.sutori.com/en/story/self-study--8HqVuRdrdvJMp161T3FaPfx6" target="_blank" rel="noopener">&#128218; Self-Study</a>
         <div class="about-intro">
-        <p>I'm an interdisciplinary creative and researcher exploring the intersection of storytelling, artificial
+        <p>Hi my name is <strong>Saria Malik</strong>, an interdisciplinary creative and researcher exploring the intersection of storytelling, artificial
         intelligence, performing arts, and human emotion. As a Writing Seminars and Cognitive Science student at
         Johns Hopkins University with a technical background in AI and robotics, my work combines creative writing,
         multimedia storytelling, performance, research, and digital media.</p>
@@ -69,12 +69,11 @@ window.PORTFOLIO = {
 
           <h4 class="exp-cat">Teaching</h4>
           <div class="tl"><span class="tl-d">Feb 2026&ndash;Present</span><h4>Student Tutor &mdash; MATH &middot; Center for Educational Outreach, Johns Hopkins</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Instructed 2 students in mathematics each semester who are approaching grade-level proficiency by 15 points.</li><li>Prepared academic tutoring lessons based on student engagement and proficiency and tailored the lessons to their needs; this method increased students' performance by 1 level after each lesson.</li></ul></div>
-          <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>General Student Intern &mdash; Center for Educational Outreach, Johns Hopkins University</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Designed and wrote the annual report and communicated adjustments to accurately represent 7 educational outreach programs.</li><li>Researched grant opportunities and executed general CEO office tasks before deadlines to communicate findings with executive leaders for their departments.</li></ul></div>
           <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>SABES Intern &mdash; Center for Educational Outreach, Johns Hopkins</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Co-facilitated student instructor trainings every semester for approximately 10 incoming new hires and managed the student engineering kits inventory for five different grade levels while maintaining stock.</li><li>Prepared training and classroom materials, conducted and analyzed student surveys, pre-designed teacher introductory lessons using Microsoft Office, and selected engaging engineering curriculums for two&ndash;three schools.</li></ul></div>
           <div class="tl"><span class="tl-d">Summer 2024</span><h4>STEM Lab Tech Intern &mdash; Divaneering Impact Lab</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Achieved 100% female student participation in STEM programming through hands-on project-based curriculum design.</li><li>Developed 4 interdisciplinary STEM projects linking cosmetics and electrical engineering to broaden technical engagement.</li></ul></div>
 
-          <h4 class="exp-cat">Leadership</h4>
-          <div class="tl"><span class="tl-d">2025&ndash;Present</span><h4>Student Leadership Board &mdash; Cummings &amp; Clark Scholars, JHU</h4><p>Mentoring incoming scholars, leading orientation and academic prep, fostering community excellence.</p></div>
+          <h4 class="exp-cat">Outreach</h4>
+          <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>General Student Intern &mdash; Center for Educational Outreach, Johns Hopkins University</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Designed and wrote the annual report and communicated adjustments to accurately represent 7 educational outreach programs.</li><li>Researched grant opportunities and executed general CEO office tasks before deadlines to communicate findings with executive leaders for their departments.</li></ul></div>
 
           <h4 class="exp-cat">Research Labs</h4>
           <div class="tl"><span class="tl-d">Summer 2024</span><h4>Surgical Pathology Lab Intern &mdash; Johns Hopkins Hospital</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Handled 100+ tissue samples, organized ~20 daily deliveries, and enforced quality control across lab operations following ~8 EPIC training modules.</li><li>Completed ~6 professional development sessions and ~10 department seminars covering clinical operations and lab quality standards.</li></ul></div>
@@ -99,6 +98,7 @@ window.PORTFOLIO = {
           <div class="w-tabs" role="tablist" aria-label="Education">
             <button type="button" class="w-tab active" role="tab" aria-selected="true" data-sheet="w-edu-jhu">Johns Hopkins University</button>
             <button type="button" class="w-tab" role="tab" aria-selected="false" data-sheet="w-edu-abroad">Study Abroad</button>
+            <button type="button" class="w-tab" role="tab" aria-selected="false" data-sheet="w-edu-coursework">Coursework</button>
           </div>
           <div class="w-sheets">
             <article class="w-sheet active" id="w-edu-jhu" role="tabpanel">
@@ -136,6 +136,18 @@ window.PORTFOLIO = {
                 </div>
               </div>
             </article>
+            <article class="w-sheet" id="w-edu-coursework" role="tabpanel">
+              <div class="course-grid">
+                <div><h4>Johns Hopkins University</h4>
+                  <ul><li>Gateway Java <i>2024</i></li><li>Calculus I (Engineering) <i>2024</i></li><li>Calculus II (Engineering) <i>2025</i></li><li>Physics I (Engineering) <i>2024</i></li><li>Physics I Lab (Engineering) <i>2024</i></li><li>Computer Ethics <i>2025</i></li><li>Language, Media &amp; AI Lab <i>2026</i></li><li>Language and Mind <i>2026</i></li><li>Intro to Philosophy and AI <i>2026</i></li><li>Engineering Design I <i>2024</i></li><li>Engineering Design II <i>2025</i></li><li>Engineering Design III (Chile) <i>2026</i></li></ul>
+                  <h4>Writing</h4>
+                  <ul><li>Introduction to Fiction &amp; Poetry I</li><li>Introduction to Fiction &amp; Poetry II</li><li>The Craft of Fiction</li><li>The Craft of Poetry</li><li>Reintroduction to Writing (Non-Human Speech)</li><li>Cosmic Horror and Weird Fiction</li><li>Black Histories and Hauntings</li><li>Performative Politics</li></ul>
+                </div>
+                <div><h4>Western High School</h4>
+                  <ul><li>AP Computer Science Principles <i>2021&ndash;2022</i></li><li>Computer Science Essentials <i>2020&ndash;2021</i></li><li>Application Development 1 <i>2023&ndash;2024</i></li><li>Application Development 2 <i>2023&ndash;2024</i></li><li>Foundations of Computer Science <i>2023&ndash;2024</i></li><li>AP Computer Science A <i>2022&ndash;2023</i></li></ul>
+                </div>
+              </div>
+            </article>
           </div>
         </div>`
     },
@@ -160,20 +172,6 @@ window.PORTFOLIO = {
         <div class="skill-cluster"><h4>Frameworks &amp; Tools</h4><span>Docker</span><span>Jira</span><span>Bitbucket</span><span>Git/GitHub</span><span>VS Code</span><span>IntelliJ IDEA</span><span>OpenCode</span><span>Flask</span><span>gevent</span><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Postgres / Supabase</span><span>Framer Motion</span><span>Linux</span><span>systemd</span><span>Deployment Pipelines</span><span>Process / Container Management</span></div>
         <div class="skill-cluster"><h4>LLMs</h4><span>deepseek-v4-flash</span><span>deepseek-v4-pro</span><span>glm-5.2</span><span>kimi-k3</span><span>kimi-k2.7-code</span><span>qwen3.6-27b</span><span>gemma-4-31b-it</span><span>gpt-oss-120b</span></div>
         <div class="skill-cluster"><h4>Engineering &amp; Design</h4><span>3D Printing Prototyping</span><span>Autodesk Fusion (CAD)</span><span>Prototyping</span><span>Technical Research</span><span>Computer Ethics</span></div>`
-    },
-    {
-      id: "coursework", region: "parietal", title: "Coursework", type: "coursework",
-      body: `
-        <div class="course-grid">
-          <div><h4>Johns Hopkins University</h4>
-            <ul><li>Gateway Java <i>2024</i></li><li>Calculus I (Engineering) <i>2024</i></li><li>Calculus II (Engineering) <i>2025</i></li><li>Physics I (Engineering) <i>2024</i></li><li>Physics I Lab (Engineering) <i>2024</i></li><li>Computer Ethics <i>2025</i></li><li>Language, Media &amp; AI Lab <i>2026</i></li><li>Language and Mind <i>2026</i></li><li>Intro to Philosophy and AI <i>2026</i></li><li>Engineering Design I <i>2024</i></li><li>Engineering Design II <i>2025</i></li><li>Engineering Design III (Chile) <i>2026</i></li></ul>
-            <h4>Writing</h4>
-            <ul><li>Introduction to Fiction &amp; Poetry I</li><li>Introduction to Fiction &amp; Poetry II</li><li>The Craft of Fiction</li><li>The Craft of Poetry</li><li>Reintroduction to Writing (Non-Human Speech)</li><li>Cosmic Horror and Weird Fiction</li><li>Black Histories and Hauntings</li><li>Performative Politics</li></ul>
-          </div>
-          <div><h4>Western High School</h4>
-            <ul><li>AP Computer Science Principles <i>2021&ndash;2022</i></li><li>Computer Science Essentials <i>2020&ndash;2021</i></li><li>Application Development 1 <i>2023&ndash;2024</i></li><li>Application Development 2 <i>2023&ndash;2024</i></li><li>Foundations of Computer Science <i>2023&ndash;2024</i></li><li>AP Computer Science A <i>2022&ndash;2023</i></li></ul>
-          </div>
-        </div>`
     },
     {
       id: "projects", region: "frontal", title: "Projects", type: "projects",
@@ -207,8 +205,8 @@ window.PORTFOLIO = {
           <div class="lead"><h4>NHS Treasurer</h4><p>Managed chapter finances, coordinated community service initiatives, oversaw fundraising.</p></div>
           <div class="lead"><h4>Drum Major</h4><p>Baltimore Twilighters Marching Band since 2016; competitive dancer; Executive Board roles.</p></div>
           <div class="lead"><h4>Music Director &mdash; JHU Dance Team</h4><p>Music selection, audio editing, choreography synchronization.</p></div>
-          <div class="lead"><h4>Clark Scholars Cohort Leader</h4><p>Cohort Leader for JHU Clark Scholars Class of 2028; peer mentorship and orientation.</p></div>
-          <div class="lead"><h4>Cummings Scholars Board</h4><p>Student Leadership Board Member; shaping program initiatives and community engagement.</p></div>
+          <div class="lead"><h4>Clark Scholars Cohort Leader</h4><p>Cohort Leader for the JHU Clark Scholars Class of 2028 &mdash; mentoring incoming scholars, leading orientation and academic prep, and fostering community excellence.</p></div>
+          <div class="lead"><h4>Cummings Scholars Student Leadership Board</h4><p>Student Leadership Board Member for the Cummings &amp; Clark Scholars at JHU &mdash; mentoring incoming scholars, leading orientation and academic prep, fostering community excellence, and shaping program initiatives and community engagement.</p></div>
           <div class="lead"><h4>AI Product Leadership &mdash; ai&amp;</h4><p>Led a 3-person intern team with 258 commits on a production AI platform.</p></div>
           <div class="lead"><h4>"Be the Bridge" Ambassador</h4><p>Ambassador for Code in the Schools, Baltimore; bridging youth and technology education.</p></div>
         </div>`
@@ -226,8 +224,7 @@ window.PORTFOLIO = {
         <h4>2026 Volunteer Events</h4>
         <ul class="com-list"><li>STEM Grade School Engineering Event &mdash; Watershed Activity Center</li><li>Cummings Scholars Banquet &mdash; setup &amp; awards</li><li>CTY / Baltimore Emerging Scholars Ceremony &mdash; panelist &amp; speaker</li><li>Project X / Boast Campus Visit &mdash; STEM demo</li><li>BFSA Juneteenth Event &mdash; STEM elementary demo</li></ul>
         <h4>Ongoing &amp; Past Work</h4>
-        <ul class="com-list"><li>Volunteered with Amazon &amp; local shelters to distribute essentials.</li><li>Connected NICU families at GBMC via "Bonding Hearts."</li><li>Formulated toiletry kits for the Ronald McDonald House.</li><li>Packaged over 60,000 diapers in Durham, NC.</li><li>Planted green-life for a pocket forest in Santiago, Chile.</li><li>Organized peer tutoring, cleanups, and charity events in high school.</li></ul>
-        <button type="button" class="next-btn" data-next="dino">Next &rarr; The Game That Started It All</button>`
+        <ul class="com-list"><li>Volunteered with Amazon &amp; local shelters to distribute essentials.</li><li>Connected NICU families at GBMC via "Bonding Hearts."</li><li>Formulated toiletry kits for the Ronald McDonald House.</li><li>Packaged over 60,000 diapers in Durham, NC.</li><li>Planted green-life for a pocket forest in Santiago, Chile.</li><li>Organized peer tutoring, cleanups, and charity events in high school.</li></ul>`
     },
     {
       id: "dino", region: "occipital", title: "The Game That Started It All", type: "game",

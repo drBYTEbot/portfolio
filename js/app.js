@@ -37,7 +37,7 @@
 
   // ---- Landing ----
   document.getElementById('exploreBtn').addEventListener('click', startExplore);
-  document.getElementById('skipBtn').addEventListener('click', () => { window.location.href = 'page.html'; });
+  document.getElementById('skipBtn').addEventListener('click', () => { window.location.href = 'traditional-view.html'; });
 
   function startExplore() {
     landing.style.display = 'none';
@@ -56,7 +56,7 @@
   });
 
   // ---- Navigation ----
-  document.getElementById('pageBtn').addEventListener('click', () => { window.location.href = 'page.html'; });
+  document.getElementById('pageBtn').addEventListener('click', () => { window.location.href = 'traditional-view.html'; });
 
   // ---- Arcade music mute toggle ----
   const muteBtn = document.getElementById('muteBtn');
@@ -166,22 +166,6 @@
     document.body.removeChild(ta); if (cb) cb();
   }
 
-  // Next-page navigation between sections (works in panel and traditional view)
-  document.addEventListener('click', (e) => {
-    const b = e.target.closest('.next-btn');
-    if (!b) return;
-    const nextId = b.dataset.next;
-    if (!nextId) return;
-    if (b.closest('#panelBody')) {
-      open(nextId);
-      const card = panel.querySelector('.panel-card');
-      if (card) card.scrollTop = 0;
-    } else {
-      const target = document.getElementById('sec-' + nextId);
-      if (target) target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
-    }
-  });
-
   // Writing notebook: switch sheets via the scrollable top tabs
   document.addEventListener('click', (e) => {
     const tab = e.target.closest('.w-tab');
@@ -270,7 +254,7 @@
     </section>`;
   }
 
-  // ---- Chrome Dino game (matches main-branch build.js behavior) ----
+  // ---- Chrome Dino game ----
   const dinoReg = (window.__dino = window.__dino || { instances: [], active: null, keyBound: false });
   function stopAllDino() { dinoReg.instances.forEach((i) => i.stop()); dinoReg.active = null; }
 
