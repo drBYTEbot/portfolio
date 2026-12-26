@@ -42,13 +42,14 @@
   });
 
   // --- Group sections by region, place neurons ---
+  // Sections with an explicit `pos` are placed manually and don't affect auto-layout.
   const byRegion = {};
-  data.sections.forEach((s) => { (byRegion[s.region] = byRegion[s.region] || []).push(s); });
+  data.sections.forEach((s) => { if (!s.pos) (byRegion[s.region] = byRegion[s.region] || []).push(s); });
   const hub = data.regions.brainstem.anchor;
 
   data.sections.forEach((s) => {
     const reg = data.regions[s.region];
-    const list = byRegion[s.region];
+    const list = byRegion[s.region] || [];
     const idx = list.indexOf(s);
     const n = list.length;
     const spread = (idx - (n - 1) / 2) * 0.55;

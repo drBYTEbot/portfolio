@@ -441,3 +441,20 @@ kbd {
 
 /* "Who should I be for Halloween?" — smaller type so every poem line fits on one line */
 #w-who-should-i-be-for-halloween p { font-size: 0.78rem; letter-spacing: -0.01em; }
+
+/* Experience category headings */
+.timeline .exp-cat { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 26px 0 8px; line-height: 28px; padding-left: 6px; }
+.timeline .exp-cat:first-child { margin-top: 0; }
+.panel-card .timeline .exp-cat { color: #b0453a; margin: 28px 0 10px; }
+.panel-card .timeline .exp-cat:first-child { margin-top: 0; }
+
+/* Awards cards */
+.award-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.award { background: transparent; border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.award h4 { font-family: var(--font-serif); font-size: 1.15rem; margin: 0 0 4px; color: var(--gold-light); }
+.award .award-meta { font-family: var(--font-mono); font-size: 0.76rem; color: var(--gold); margin: 0 0 6px; }
+.award p { font-size: 0.9rem; color: var(--text-dim); line-height: 1.5; margin: 0; }
+.panel-card .award { background: #fffefb; border: 1px solid rgba(120,95,30,0.45); }
+.panel-card .award h4 { color: #1b1d26; text-decoration: underline; text-underline-offset: 3px; line-height: 28px; margin: 0; }
+.panel-card .award .award-meta { color: #b0453a; line-height: 28px; margin: 0; }
+.panel-card .award p { color: #3a3f4a; line-height: 28px; margin: 0; }

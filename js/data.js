@@ -32,17 +32,23 @@ window.PORTFOLIO = {
         <button type="button" class="tts-btn" data-tts>&#9836; Read aloud</button>
         <a class="link-btn" href="https://www.sutori.com/en/story/self-study--8HqVuRdrdvJMp161T3FaPfx6" target="_blank" rel="noopener">&#128218; Self-Study</a>
         <div class="about-intro">
-        <p>I'm <strong>Saria Malik</strong> &mdash; a cognitive science and writing seminars double major at the
-        <strong>Johns Hopkins Whiting School of Engineering</strong>, driven by the belief that the most powerful
-        technology lives at the intersection of logic and creativity.</p>
-        <p>My work spans cognitive science, writing, programming, and robotics. I'm passionate about research, team
-        leadership, and engineering that's infused with curiosity and craft. I'm also a
-        <strong>U.S. Congressional App Challenge winner</strong> (Maryland's 2nd District, 2023&ndash;2024), a
-        <strong>Clark Scholars Peer Leader</strong> at JHU, a <strong>Cummings Scholars Student Leadership Board Member</strong>,
+        <p>I'm an interdisciplinary creative and researcher exploring the intersection of storytelling, artificial
+        intelligence, performing arts, and human emotion. As a Writing Seminars and Cognitive Science student at
+        Johns Hopkins University with a technical background in AI and robotics, my work combines creative writing,
+        multimedia storytelling, performance, research, and digital media.</p>
+        <p>I'm passionate about building narratives that connect technology and humanity through poetry, fiction,
+        theater, digital campaigns, and AI-focused storytelling. My projects include multimedia Bible storytelling,
+        science fiction writing centered around artificial intelligence, digital marketing eBooks, and interdisciplinary
+        artistic production.</p>
+        <p>Outside of research and writing, I have experience in dance, theater, youth arts education, youth STEM
+        education and performance leadership, previously served as Music Director for the Johns Hopkins Competitive
+        Hip Hop Dance Team.</p>
+        <p>I'm especially interested in creative technology, digital storytelling, media studies, AI ethics, audience
+        engagement, and interdisciplinary artistic innovation.</p>
+        <p>I'm also a <strong>U.S. Congressional App Challenge winner</strong> (Maryland's 2nd District, 2023&ndash;2024),
+        a <strong>Clark Scholars Peer Leader</strong> at JHU, a <strong>Cummings Scholars Student Leadership Board Member</strong>,
         and a proud WISE program alum.</p>
-        <p>Whether I'm developing software at <strong>nVeris Tech</strong> or <strong>ai&amp;</strong>, leading workshops for
-        incoming scholars, or exploring performing arts, I bring the same principle to everything:
-        <em>the engineer builds what the artist imagines.</em></p>
+        <p><em>The engineer builds what the artist imagines.</em></p>
         </div>
         <ul class="kv">
           <li><span>Major</span><span>CogSci &amp; Writing Seminars</span></li>
@@ -57,23 +63,92 @@ window.PORTFOLIO = {
       id: "experience", region: "temporal", title: "Experience", type: "timeline",
       body: `
         <div class="timeline">
+          <h4 class="exp-cat">Tech</h4>
           <div class="tl"><span class="tl-d">Jun&ndash;Aug 2026</span><h4>AI Engineering Intern &mdash; ai&amp;</h4><div class="tl-loc">Yokohama, Kanagawa, Japan</div><ul><li>Directed construction of a production AI app-generation platform, contributing 258 commits across a 3-engineer team for natural-language web app generation.</li><li>Integrated LLM agents with multimodel routing across 7+ models via OpenAI-compatible APIs, implementing session management, model selection, token analytics, and cost tracking.</li><li>Constructed real-time AI streaming infrastructure using WebSockets and Server-Sent Events across 58 REST routes to deliver AI-generated code to concurrent browser sessions with 300-second streaming reliability windows.</li><li>Engineered secure multi-tenant backend using Python, PostgreSQL, JWT authentication, and Docker with per-user data isolation across 7 database tables and a 10-connection thread pool for concurrent AI workloads.</li><li>Fabricated 99 process-isolated preview environments with automated server spawning across ports 4101&ndash;4199, 30-second health probes, and dead-process recovery supporting 5 concurrent previews per user.</li></ul></div>
-          <div class="tl"><span class="tl-d">Summer 2026</span><h4>AI Hackathon Winner &amp; Best Use of AI &mdash; AI&amp; Student Token Program, Japan</h4><div class="tl-loc">Japan</div><ul><li>Won the AI Hackathon for the AI&amp; Student Token Program in Japan (Summer 2026).</li><li>Awarded Best Use of AI for the AI&amp; Student Token Program in Japan (Summer 2026).</li></ul></div>
           <div class="tl"><span class="tl-d">Jul&ndash;Aug 2025</span><h4>Software Development Intern &mdash; nVeris Tech</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Formulated 25% of Pulse, an AI-enhanced platform enabling customer experience managers to analyze campaign feedback.</li><li>Produced 6 features including auto-generated surveys, AI-summarized responses, and data visualizations for feedback trends and next-step suggestions.</li><li>Built and maintained front-end and back-end functionality for ~15 application endpoints using Ruby on Rails, JavaScript, and HTML within a 4-sprint agile cycle.</li><li>Guided agile development across 4 sprints using Docker, Jira, Bitbucket, VS Code, and terminal workflows.</li></ul></div>
+
+          <h4 class="exp-cat">Teaching</h4>
           <div class="tl"><span class="tl-d">Feb 2026&ndash;Present</span><h4>Student Tutor &mdash; MATH &middot; Center for Educational Outreach, Johns Hopkins</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Instructed 2 students in mathematics each semester who are approaching grade-level proficiency by 15 points.</li><li>Prepared academic tutoring lessons based on student engagement and proficiency and tailored the lessons to their needs; this method increased students' performance by 1 level after each lesson.</li></ul></div>
-          <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>SABES Intern &mdash; Center for Educational Outreach, Johns Hopkins</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Co-facilitated student instructor trainings every semester for approximately 10 incoming new hires and managed the student engineering kits inventory for five different grade levels while maintaining stock.</li><li>Prepared training and classroom materials, conducted and analyzed student surveys, pre-designed teacher introductory lessons using Microsoft Office, and selected engaging engineering curriculums for two&ndash;three schools.</li></ul></div>
           <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>General Student Intern &mdash; Center for Educational Outreach, Johns Hopkins University</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Designed and wrote the annual report and communicated adjustments to accurately represent 7 educational outreach programs.</li><li>Researched grant opportunities and executed general CEO office tasks before deadlines to communicate findings with executive leaders for their departments.</li></ul></div>
-          <div class="tl"><span class="tl-d">Feb 2024&ndash;Jul 2025</span><h4>Shift Lead &mdash; Walgreens</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Unlocked the store between the hours of 5:00&ndash;8:00am to count the safe, handled store supervision, inventory, safe drops of $500.00 or more from POS systems, the pharmacy, and ensured a clean environment.</li><li>Addressed missing gaps in the schedule when the team called out, compensating for coverage of the store during call-out hours.</li></ul></div>
-          <div class="tl"><span class="tl-d">2025&ndash;Present</span><h4>Student Leadership Board &mdash; Cummings &amp; Clark Scholars, JHU</h4><p>Mentoring incoming scholars, leading orientation and academic prep, fostering community excellence.</p></div>
+          <div class="tl"><span class="tl-d">Aug 2024&ndash;Present</span><h4>SABES Intern &mdash; Center for Educational Outreach, Johns Hopkins</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Co-facilitated student instructor trainings every semester for approximately 10 incoming new hires and managed the student engineering kits inventory for five different grade levels while maintaining stock.</li><li>Prepared training and classroom materials, conducted and analyzed student surveys, pre-designed teacher introductory lessons using Microsoft Office, and selected engaging engineering curriculums for two&ndash;three schools.</li></ul></div>
           <div class="tl"><span class="tl-d">Summer 2024</span><h4>STEM Lab Tech Intern &mdash; Divaneering Impact Lab</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Achieved 100% female student participation in STEM programming through hands-on project-based curriculum design.</li><li>Developed 4 interdisciplinary STEM projects linking cosmetics and electrical engineering to broaden technical engagement.</li></ul></div>
+
+          <h4 class="exp-cat">Leadership</h4>
+          <div class="tl"><span class="tl-d">2025&ndash;Present</span><h4>Student Leadership Board &mdash; Cummings &amp; Clark Scholars, JHU</h4><p>Mentoring incoming scholars, leading orientation and academic prep, fostering community excellence.</p></div>
+
+          <h4 class="exp-cat">Research Labs</h4>
           <div class="tl"><span class="tl-d">Summer 2024</span><h4>Surgical Pathology Lab Intern &mdash; Johns Hopkins Hospital</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Handled 100+ tissue samples, organized ~20 daily deliveries, and enforced quality control across lab operations following ~8 EPIC training modules.</li><li>Completed ~6 professional development sessions and ~10 department seminars covering clinical operations and lab quality standards.</li></ul></div>
-          <div class="tl"><span class="tl-d">Aug 2023&ndash;Present</span><h4>Anna Deavere Smith Teen Pipeline</h4><p>Ongoing intensive exploring storytelling through movement, voice, and lived experience.</p></div>
-          <div class="tl"><span class="tl-d">2023&ndash;2024</span><h4>Congressional App Challenge Winner &mdash; MD-02</h4><p>Won for the Patrol App, a public-safety tool. Presented to congressional leaders.</p></div>
           <div class="tl"><span class="tl-d">Summer 2023</span><h4>Theoretical Computer Science Intern &mdash; JHU</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Investigated and implemented 4 optimization algorithms including greedy and shortest-path approaches in Python via Google Colab, benchmarking performance across ~15 test cases.</li><li>Examined performance trade-offs of algorithmic solutions against real-world system constraints with 3 faculty and peers.</li></ul></div>
           <div class="tl"><span class="tl-d">Spring 2023</span><h4>Psychological &amp; Brain Sciences Intern &mdash; JHU</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Constructed ~10 circuits, ~8 sensors, and 3 hardware systems for robotic processing in cognitive science research.</li><li>Designed a miniature robot using 1 robotics kit and ~15 components to support 3 cognitive science experimental protocols.</li></ul></div>
-          <div class="tl"><span class="tl-d">2022&ndash;2024</span><h4>Sales Associate &mdash; Foot Locker</h4><p>Operated POS systems, optimized inventory, delivered customer service.</p></div>
           <div class="tl"><span class="tl-d">Summer 2022</span><h4>Environmental Engineering Intern &mdash; JHU</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Investigated greenhouse gas emission impacts on 500,000+ Baltimore civilians and presented findings to lab stakeholders.</li><li>Built 3 Excel dashboards visualizing environmental trends across ~5,000 data points to assist data-driven research conclusions.</li></ul></div>
-          <div class="tl"><span class="tl-d">2024&ndash;May 2028</span><h4>B.A. Cognitive Science &amp; Writing Seminars &mdash; Johns Hopkins University</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Majors: Cognitive Science and Writing Seminars.</li><li>Concentration: AI, Philosophy of Mind, and Linguistics.</li></ul></div>
+
+          <h4 class="exp-cat">Retail</h4>
+          <div class="tl"><span class="tl-d">Feb 2024&ndash;Jul 2025</span><h4>Shift Lead &mdash; Walgreens</h4><div class="tl-loc">Baltimore, MD</div><ul><li>Unlocked the store between the hours of 5:00&ndash;8:00am to count the safe, handled store supervision, inventory, safe drops of $500.00 or more from POS systems, the pharmacy, and ensured a clean environment.</li><li>Addressed missing gaps in the schedule when the team called out, compensating for coverage of the store during call-out hours.</li></ul></div>
+          <div class="tl"><span class="tl-d">2022&ndash;2024</span><h4>Sales Associate &mdash; Foot Locker</h4><p>Operated POS systems, optimized inventory, delivered customer service.</p></div>
+
+          <h4 class="exp-cat">Creative Arts</h4>
+          <div class="tl"><span class="tl-d">Aug 2023&ndash;Present</span><h4>Anna Deavere Smith Teen Pipeline</h4><p>Ongoing intensive exploring storytelling through movement, voice, and lived experience.</p></div>
+        </div>`
+    },
+    {
+      id: "education", region: "parietal", title: "Education", type: "education",
+      regionLabel: "Education · Learning · Growth",
+      pos: { x: 350, y: 198 },
+      body: `
+        <div class="w-group">
+          <div class="w-tabs" role="tablist" aria-label="Education">
+            <button type="button" class="w-tab active" role="tab" aria-selected="true" data-sheet="w-edu-jhu">Johns Hopkins University</button>
+            <button type="button" class="w-tab" role="tab" aria-selected="false" data-sheet="w-edu-abroad">Study Abroad</button>
+          </div>
+          <div class="w-sheets">
+            <article class="w-sheet active" id="w-edu-jhu" role="tabpanel">
+              <div class="timeline">
+                <div class="tl"><span class="tl-d">2024&ndash;May 2028</span><h4>B.A. Cognitive Science &amp; Writing Seminars &mdash; Johns Hopkins University</h4><div class="tl-loc">Zanvyl Krieger School of Arts &amp; Sciences &middot; Baltimore, MD</div><ul><li>Majors: Cognitive Science and Writing Seminars.</li><li>Concentration: AI, Philosophy of Mind, and Linguistics.</li><li>Anticipated graduation: May 2028.</li></ul></div>
+              </div>
+            </article>
+            <article class="w-sheet" id="w-edu-abroad" role="tabpanel">
+              <div class="w-group">
+                <div class="w-tabs" role="tablist" aria-label="Study Abroad">
+                  <button type="button" class="w-tab active" role="tab" aria-selected="true" data-sheet="w-abroad-chile">Chile &middot; Jan 2026</button>
+                  <button type="button" class="w-tab" role="tab" aria-selected="false" data-sheet="w-abroad-japan">Japan &middot; Summer 2026</button>
+                </div>
+                <div class="w-sheets">
+                  <article class="w-sheet active" id="w-abroad-chile" role="tabpanel">
+                    <div class="timeline">
+                      <div class="tl"><span class="tl-d">Jan 2026</span><h4>Chile &mdash; Intercultural Exploration through Service &amp; Leadership</h4><div class="tl-loc">Santiago &amp; San Pedro de Atacama, Chile</div><ul><li>Studied Intercultural Exploration through Service &amp; Leadership in Santiago and San Pedro de Atacama.</li><li>Visited lithium mines and copper mines.</li><li>Explored salt lagoons, geysers, and flamingo sanctuaries.</li><li>Planted pocket forests and visited cultural restaurants.</li><li>Intermediate-level Spanish.</li></ul></div>
+                    </div>
+                  </article>
+                  <article class="w-sheet" id="w-abroad-japan" role="tabpanel">
+                    <div class="timeline">
+                      <div class="tl"><span class="tl-d">Jun&ndash;Aug 2026</span><h4>Japan &mdash; Study Abroad &amp; AI Engineering Internship</h4><div class="tl-loc">Yokohama &amp; Tokyo, Japan</div><ul><li>Enrolled in the CIEE Tokyo Summer Global Internship program: a 6-credit career readiness course (INSH 3816 TOJA Academic Internship) plus 3 credits of Cognitive Science Research.</li><li>Worked full time at ai&amp; as an AI Engineering Intern for 8 weeks, completing over 200 working hours.</li><li>Explored Tokyo, Sado Island, and Niigata &mdash; immersed in Japanese culture, learned beginner Japanese, tried cultural foods, and read lots of manga and watched anime.</li></ul></div>
+                    </div>
+                    <h4>About ai&amp;</h4>
+                    <div class="about-intro"><p>ai&amp; is a Japan-based, inference-first AI company built across the full stack &mdash; &ldquo;Japan&rsquo;s home of AI.&rdquo; It serves frontier open models from Japan, alongside video generation, JapanFold protein-structure research, post-training, the Build app-deployment platform, and its own data centers in Japan with 100MW+ planned capacity across NVIDIA, AMD, Tenstorrent, and Rebellions chips.</p></div>
+                    <h4>Projects in Japan</h4>
+                    <div class="lead-grid">
+                      <div class="lead"><h4>AI&amp; Studio &mdash; AI Application Generation Platform</h4><p>Led a 3-engineer team on a production platform that generates web apps from natural language &mdash; 258 commits, multi-model LLM routing across 7+ models, real-time streaming over 58 REST routes, a Python/PostgreSQL/JWT/Docker multi-tenant backend, and 99 process-isolated preview environments.</p></div>
+                      <div class="lead"><h4>ArcAIdia &mdash; 2026 Japan Hackathon</h4><p>Office-themed arcade with 3 mini-games and a claw-machine shop, all procedurally generated in HTML5 Canvas &mdash; won the AI Hackathon and Best Use of AI (AI&amp; Student Token Program, Japan).</p></div>
+                      <div class="lead"><h4>Somora &mdash; AI Education Universe</h4><p>Animated AI-education platform (Next.js, React) &mdash; a 12-module learning ecosystem where children learn AI by exploring, playing, and building real projects.</p></div>
+                      <div class="lead"><h4>Autonomous AI Agent</h4><p>Deployment configuration for an autonomous AI agent on a VM with Slack integration via an OpenAI-compatible API (hermes-agent-vm).</p></div>
+                      <div class="lead"><h4>Mother &amp; Bloom</h4><p>Premium motherhood app prototype &mdash; 20 screens, a full design system, and an integrated AI assistant (React, TypeScript).</p></div>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>`
+    },
+    {
+      id: "awards", region: "cerebellum", title: "Awards", type: "awards",
+      regionLabel: "Recognition · Honors · Awards",
+      sub: "Recognition",
+      pos: { x: 388, y: 300 },
+      body: `
+        <div class="award-grid">
+          <div class="award"><h4>U.S. Congressional App Challenge Winner</h4><div class="award-meta">2023&ndash;2024 &middot; Maryland's 2nd District (MD-02)</div><p>Won for the Patrol App, a public-safety tool; presented to congressional leaders and recognized by Congressman Dutch Ruppersberger.</p></div>
+          <div class="award"><h4>AI Hackathon Winner</h4><div class="award-meta">Summer 2026 &middot; AI&amp; Student Token Program, Japan</div><p>Won the AI Hackathon for the AI&amp; Student Token Program in Japan.</p></div>
+          <div class="award"><h4>Best Use of AI</h4><div class="award-meta">Summer 2026 &middot; AI&amp; Student Token Program, Japan</div><p>Awarded Best Use of AI for the AI&amp; Student Token Program in Japan.</p></div>
         </div>`
     },
     {
@@ -91,7 +166,9 @@ window.PORTFOLIO = {
       body: `
         <div class="course-grid">
           <div><h4>Johns Hopkins University</h4>
-            <ul><li>Gateway Java <i>2024</i></li><li>Calculus I (Engineering) <i>2024</i></li><li>Calculus II (Engineering) <i>2025</i></li><li>Physics I (Engineering) <i>2024</i></li><li>Physics I Lab (Engineering) <i>2024</i></li><li>Computer Ethics <i>2025</i></li><li>Language, Media &amp; AI Lab <i>2026</i></li><li>Engineering Design I <i>2024</i></li><li>Engineering Design II <i>2025</i></li><li>Engineering Design III (Chile) <i>2026</i></li></ul>
+            <ul><li>Gateway Java <i>2024</i></li><li>Calculus I (Engineering) <i>2024</i></li><li>Calculus II (Engineering) <i>2025</i></li><li>Physics I (Engineering) <i>2024</i></li><li>Physics I Lab (Engineering) <i>2024</i></li><li>Computer Ethics <i>2025</i></li><li>Language, Media &amp; AI Lab <i>2026</i></li><li>Language and Mind <i>2026</i></li><li>Intro to Philosophy and AI <i>2026</i></li><li>Engineering Design I <i>2024</i></li><li>Engineering Design II <i>2025</i></li><li>Engineering Design III (Chile) <i>2026</i></li></ul>
+            <h4>Writing</h4>
+            <ul><li>Introduction to Fiction &amp; Poetry I</li><li>Introduction to Fiction &amp; Poetry II</li><li>The Craft of Fiction</li><li>The Craft of Poetry</li><li>Reintroduction to Writing (Non-Human Speech)</li><li>Cosmic Horror and Weird Fiction</li><li>Black Histories and Hauntings</li><li>Performative Politics</li></ul>
           </div>
           <div><h4>Western High School</h4>
             <ul><li>AP Computer Science Principles <i>2021&ndash;2022</i></li><li>Computer Science Essentials <i>2020&ndash;2021</i></li><li>Application Development 1 <i>2023&ndash;2024</i></li><li>Application Development 2 <i>2023&ndash;2024</i></li><li>Foundations of Computer Science <i>2023&ndash;2024</i></li><li>AP Computer Science A <i>2022&ndash;2023</i></li></ul>
@@ -150,17 +227,7 @@ window.PORTFOLIO = {
         <ul class="com-list"><li>STEM Grade School Engineering Event &mdash; Watershed Activity Center</li><li>Cummings Scholars Banquet &mdash; setup &amp; awards</li><li>CTY / Baltimore Emerging Scholars Ceremony &mdash; panelist &amp; speaker</li><li>Project X / Boast Campus Visit &mdash; STEM demo</li><li>BFSA Juneteenth Event &mdash; STEM elementary demo</li></ul>
         <h4>Ongoing &amp; Past Work</h4>
         <ul class="com-list"><li>Volunteered with Amazon &amp; local shelters to distribute essentials.</li><li>Connected NICU families at GBMC via "Bonding Hearts."</li><li>Formulated toiletry kits for the Ronald McDonald House.</li><li>Packaged over 60,000 diapers in Durham, NC.</li><li>Planted green-life for a pocket forest in Santiago, Chile.</li><li>Organized peer tutoring, cleanups, and charity events in high school.</li></ul>
-        <button type="button" class="next-btn" data-next="research">Next &rarr; AI &amp; Research</button>`
-    },
-    {
-      id: "research", region: "occipital", title: "AI & Research", type: "research",
-      body: `
-        <div class="res-grid">
-          <div class="res"><h4>Artificial Intelligence</h4><p>Interested in ML, NLP, and ethical AI development &mdash; how models understand and augment humans.</p></div>
-          <div class="res"><h4>Robotics</h4><p>Passionate about embodied AI and autonomous systems bridging perception, planning, and action.</p></div>
-          <div class="res"><h4>PhD Aspirations</h4><p>Planning a PhD at the intersection of cognitive science, AI, and robotics.</p></div>
-          <div class="res"><h4>STEM Advocacy</h4><p>Committed to increasing women's representation in AI and STEM through mentorship.</p></div>
-        </div>`
+        <button type="button" class="next-btn" data-next="dino">Next &rarr; The Game That Started It All</button>`
     },
     {
       id: "dino", region: "occipital", title: "The Game That Started It All", type: "game",
@@ -418,5 +485,5 @@ window.PORTFOLIO = {
       (w.reflection ? '<div class="w-reflection"><h4 class="w-refl-title">' + (w.reflectionTitle || 'Reflections') + '</h4>' + w.reflection + '</div>' : '') +
     '</article>'
   ).join('');
-  sec.body = '<div class="writing"><div class="w-tabs" role="tablist" aria-label="Writing pieces">' + tabs + '</div><div class="w-sheets">' + sheets + '</div></div>';
+  sec.body = '<div class="w-group"><div class="w-tabs" role="tablist" aria-label="Writing pieces">' + tabs + '</div><div class="w-sheets">' + sheets + '</div></div>';
 })();

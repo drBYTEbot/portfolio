@@ -186,16 +186,18 @@
   document.addEventListener('click', (e) => {
     const tab = e.target.closest('.w-tab');
     if (!tab) return;
-    const group = tab.closest('.writing');
+    const group = tab.closest('.w-group');
     if (!group) return;
     const sheetId = tab.dataset.sheet;
     group.querySelectorAll('.w-tab').forEach((t) => {
+      if (t.closest('.w-group') !== group) return;
       const on = t === tab;
       t.classList.toggle('active', on);
       t.setAttribute('aria-selected', String(on));
     });
     let activeSheet = null;
     group.querySelectorAll('.w-sheet').forEach((sh) => {
+      if (sh.closest('.w-group') !== group) return;
       const on = sh.id === sheetId;
       sh.classList.toggle('active', on);
       if (on) activeSheet = sh;
