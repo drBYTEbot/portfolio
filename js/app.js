@@ -13,6 +13,12 @@
   const panelTitle = document.getElementById('panelTitle');
   const panelBody = document.getElementById('panelBody');
 
+  // Keep the URL shareable: #<section-id> reflects the open panel (e.g. index.html#writing)
+  function setHash(id) {
+    const base = location.pathname + location.search;
+    try { history.replaceState(null, '', id ? base + '#' + id : base); } catch (e) {}
+  }
+
   function getVisited() {
     try { return new Set(JSON.parse(localStorage.getItem(STORE) || '[]')); }
     catch (e) { return new Set(); }
@@ -53,6 +59,7 @@
     if (window.Background) window.Background.stop('brainFx');
     landing.style.display = 'grid';
     if (window.Background) window.Background.start('landingCanvas');
+    setHash(null);
   });
 
   // ---- Navigation ----
@@ -107,6 +114,10 @@
       if (dino) initDino(dino);
     }
     setupChatAnim(panelBody);
+    document.querySelectorAll('.neuron.active').forEach((n) => n.classList.remove('active'));
+    const node = document.querySelector('.neuron[data-id="' + id + '"]');
+    if (node) node.classList.add('active');
+    setHash(id);
   }
   window.__APP__ = { open };
 
@@ -244,6 +255,7 @@
     stopAllDino();
     stopTts();
     document.querySelectorAll('.neuron.active').forEach((n) => n.classList.remove('active'));
+    setHash(null);
   }
 
   // ---- Section renderer (panel + traditional share markup) ----
@@ -261,10 +273,17 @@
   // reduced-motion: skip landing animation auto-start is fine; still allow explore
   updateProgress();
 
-  // Deep-link: "Back to Mind" from the page view should open the brain directly.
-  // Consume the hash and strip it so a later refresh returns to the landing screen.
+  // Deep-links:
+  //   #mind      -> open the brain directly (used by "Back to Mind" on the page view)
+  //   #<section> -> open that section's panel directly (e.g. index.html#writing)
   if (location.hash === '#mind') {
     history.replaceState(null, '', location.pathname + location.search);
     startExplore();
+  } else if (location.hash.length > 1) {
+    const wanted = location.hash.slice(1);
+    if (data.sections.some((s) => s.id === wanted)) {
+      startExplore();
+      open(wanted);
+    }
   }
 })();
